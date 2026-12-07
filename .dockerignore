@@ -1,0 +1,38 @@
+# VCS
+.git
+.gitignore
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__
+*.py[cod]
+*.pyo
+.venv
+venv
+*.egg-info
+.pytest_cache
+.mypy_cache
+
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+dist
+build
+coverage
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
